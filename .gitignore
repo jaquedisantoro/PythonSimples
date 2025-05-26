@@ -1,0 +1,12 @@
+# Pasta de ambiente virtual
+.venv/
+
+# Arquivos temporários do VS Code
+.vscode/
+__pycache__/
+
+# Checkpoints do Jupyter
+.ipynb_checkpoints/
+
+# Arquivo de execução do Windows (se estiver no seu projeto)
+executar.bat
